@@ -1,0 +1,26 @@
+/* Pantalla de Scrivot en el escritorio de WordPress. Colores de DESIGN.md (Día). */
+.scrivot { max-width: 760px; }
+.scrivot-marca { display: flex; align-items: center; gap: 12px; margin: 8px 0 16px; }
+.scrivot-marca h1 { margin: 0; padding: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; }
+.scrivot-orb {
+	width: 32px; height: 32px; border-radius: 50%;
+	background: radial-gradient(circle at 30% 30%, #ffffff 0, #3de8c9 30%, #8e87ff 65%, #4f46e5 100%);
+	box-shadow: 0 0 18px rgba(79, 70, 229, 0.35);
+}
+.scrivot-tarjeta {
+	background: #fff; border: 1px solid #e3e3ef; border-radius: 18px;
+	padding: 24px 28px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 15, 38, 0.04);
+}
+.scrivot-tarjeta h2 { margin-top: 0; font-size: 18px; }
+.scrivot-tarjeta p { font-size: 14px; line-height: 1.6; color: #3f3f5a; }
+.scrivot-pasos { margin: 12px 0 20px 18px; color: #3f3f5a; }
+.scrivot-pasos li { margin-bottom: 6px; }
+.scrivot .button-primary { background: #4f46e5; border-color: #4f46e5; border-radius: 12px; }
+.scrivot .button-primary:hover, .scrivot .button-primary:focus { background: #4338ca; border-color: #4338ca; }
+.scrivot .button { border-radius: 12px; }
+.scrivot-estado { display: flex; align-items: center; gap: 8px; font-weight: 600; color: #0f0f26 !important; }
+.scrivot-punto { width: 10px; height: 10px; border-radius: 50%; background: #0c9a82; box-shadow: 0 0 0 4px rgba(12, 154, 130, 0.15); }
+.scrivot-interruptor { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; margin: 4px 0 8px; }
+.scrivot-alerta { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 12px; padding: 10px 14px; color: #9a3412 !important; }
+.scrivot-progreso { color: #4f46e5 !important; font-weight: 600; }
+.scrivot-desconectar { margin-top: 8px; }
